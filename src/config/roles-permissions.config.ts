@@ -211,7 +211,7 @@ export const ROLE_PERMISSIONS_CONFIG: Record<RoleType, RolePermissionConfig> = {
       "schools", // Schools Directory
       "coaches", // Certified Coaches
       "fencers",
-      "players", // Athletes & Players Sidebar Menu
+      // "players", // Athletes & Players Sidebar Menu
       "settings",
     ],
   },
